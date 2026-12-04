@@ -1,0 +1,27 @@
+# SUNSETS — Presentation direction
+Status: creative direction approved in discussion 2026-12-04; slide production and website copy integration pending. This specification extends BRAND_STORY.md and brand-tokens.json; retain existing approved narrative and assets.
+## Brand architecture
+SUNSETS — An NSQ Global concept. Design by Studio NSQ (secondary credit where appropriate). NSQ Global is the intended IP holding entity; legal ownership/assignment and exact registered entity name require confirmation. This is a branding direction, not a legal determination.
+## Visual master
+16:9, image-led, sleek, minimal, iconic, immersive. Use existing gold U-horizon wordmark, POINA display 400 (horizon E), Montserrat Light 300 body. Canonical palette from brand-tokens.json: night #07131F, night_2 #0B1B29, surface #112638, sky #6E91AA, amber #D28A50, horizon #E9B77E, afterglow #A85F58, text #EEF1F3. Subtle midnight-to-dusk gradient, no white slide backgrounds. Natural light blue upper sky, gold/peach illuminated clouds, dominant radiant amber horizon, warm landscape and realistic shadows; avoid both orange wash and blue-hour flattening. Imagery typically 65–100% except necessary detail slides. Fine gold rules or occasional arch, not multiple decorative stars/lines; no generic icons where unnecessary. Keep real logo asset, not AI-recreated text. Reuse approved website imagery and copy; new renders clearly illustrative until real footage available.
+## Slide family
+1. Cover: full bleed destination, logo, WHERE EVERY HOUR IS GOLDEN, An NSQ Global concept.
+2. Destination reveal: full bleed image, discreet place/country caption and optional poetic line.
+3. Editorial concept: 65–75% image, subtle gradient text zone, headline and short paragraph; optional three pillars.
+4. Sensory detail: hero scene plus 2–3 material, drink, tableware or furniture closeups.
+5. Guest ritual: four stages Arrive / Choose a Horizon / Golden Hour / Afterglow.
+6. Time-zone/network: restrained map or timeline, readable labels; actual local solar times, distinguish produced loops from future live feeds.
+7. Partner/business: restrained data and concise copy, no invented metrics.
+8. Closing: full bleed, slogan and philosophy.
+## Narrative and website copy additions (draft for integration)
+ONE ROOFTOP. A WORLD OF GOLDEN HOURS.
+Guests do not simply book a table. They choose a horizon.
+ICONIC SKYLINES — Familiar icons, seen in a new light.
+HIDDEN HORIZONS — Extraordinary landscapes, far beyond the everyday.
+CURATED MOMENTS — Every detail, designed around a place and a moment in time.
+BEYOND THE SKYLINE — The horizon is only the beginning. From the first sip to the last light, each destination brings together its own palette of flavours, textures, sound and atmosphere. Furniture, finishes, glassware, cutlery and service are carefully considered as part of one coherent experience. Technology disappears; the destination remains.
+## Destination experience design
+New York: Smoked Manhattan or Long Island iced tea, walnut, smoked glass, restrained metal; Singapore: Singapore Sling and destination-inspired flavours, refined tropical materials; Serengeti: develop locally grounded flavours with culinary specialists, linen, teak, stitched leather, acacia-inspired cues; salt flats: mineral clarity, pale stone, polished metal. All proposed menu/tableware details are concepts, not confirmed offerings. Glassware references to follow. Avoid stereotyped decor; subtle sensory coherence instead of themed restaurant.
+Balance recognizable cities with rare natural horizons; proposed premium candidates include Zhangjiajie, China and other visually exceptional landscapes. Validate exact location names, viewpoints, capture rights, weather, solar timing and feed feasibility before publishing. Existing time-zone database should be reused and expanded with destination-specific sensory and content metadata. Phase 1 produced 4K loops; phase 2 live feeds subject to network/capture feasibility.
+## Production sequence
+Lock master visual direction (approved); reconcile website copy with BRAND_STORY.md and this addendum; build reusable native Google Slides master/examples and actual deck; publish approved deck in Studio NSQ portal with appropriate access controls. Preserve private preview/noindex and do not expose commercial/IP details publicly without approval. POINA availability in Google Slides must be tested; preserve logo as asset, use approved substitute for editable headings only if necessary.
